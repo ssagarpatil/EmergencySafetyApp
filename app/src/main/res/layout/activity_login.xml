@@ -7,17 +7,19 @@
 
     <EditText
         android:id="@+id/etMobileLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:hint="Mobile Number"
         android:inputType="phone"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:minHeight="48dp" />
 
     <EditText
         android:id="@+id/etPinLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:hint="PIN"
         android:inputType="numberPassword"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:minHeight="48dp" />
 
     <Button
         android:id="@+id/btnLogin"
